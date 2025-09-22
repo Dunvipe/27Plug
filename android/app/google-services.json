@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "422802060202",
+    "project_id": "plug-527f3",
+    "storage_bucket": "plug-527f3.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:422802060202:android:675d310ce34d51eec871d3",
+        "android_client_info": {
+          "package_name": "com.johnkiigi.plug"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "422802060202-p5d6enusild1g9sttoi221cs1montqre.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.johnkiigi.plug",
+            "certificate_hash": "45af23520be66aabb327ba77ad326078b172e2da"
+          }
+        },
+        {
+          "client_id": "422802060202-ufvpjqmv7r3pto4vbjenrdhjlgtmuehf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.johnkiigi.plug",
+            "certificate_hash": "823cbfc347a298595e7fd5025c4d170f2fbf1622"
+          }
+        },
+        {
+          "client_id": "422802060202-itd2mra1kvc65s51l9p7m274ekmjptmn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDTJKM20tUcs2YsMlo8jE710QKeUvYqTc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "422802060202-itd2mra1kvc65s51l9p7m274ekmjptmn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "422802060202-uh8u3uupo5g0kdn82ni7h5nu012p00hs.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.johnkiigi.plug"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
